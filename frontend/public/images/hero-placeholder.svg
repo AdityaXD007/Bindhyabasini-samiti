@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" role="img" aria-label="Sample hero image placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5a1212" />
+      <stop offset="50%" stop-color="#7c1d1d" />
+      <stop offset="100%" stop-color="#450c0c" />
+    </linearGradient>
+    <pattern id="weave" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M32 4 L60 32 L32 60 L4 32 Z" fill="none" stroke="#f59e0b" stroke-opacity="0.14" stroke-width="1.5" />
+      <circle cx="32" cy="32" r="3" fill="#f59e0b" fill-opacity="0.16" />
+    </pattern>
+  </defs>
+  <rect width="1600" height="720" fill="url(#bg)" />
+  <rect width="1600" height="720" fill="url(#weave)" />
+  <rect x="28" y="28" width="1544" height="664" fill="none" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="2" />
+  <rect x="42" y="42" width="1516" height="636" fill="none" stroke="#fef3c7" stroke-opacity="0.2" stroke-width="1" />
+  <g transform="translate(800 360)" text-anchor="middle" font-family="Georgia, serif">
+    <rect x="-260" y="-66" width="520" height="132" rx="8" fill="#2b0707" fill-opacity="0.65" stroke="#f59e0b" stroke-opacity="0.5" />
+    <text y="-10" fill="#fef3c7" font-size="34" font-weight="700" letter-spacing="4">SAMPLE HERO PHOTO</text>
+    <text y="30" fill="#f5deb3" font-size="18" font-family="system-ui, sans-serif">Place hero.jpg in frontend/public/images/ or upload in Django Admin</text>
+  </g>
+</svg>

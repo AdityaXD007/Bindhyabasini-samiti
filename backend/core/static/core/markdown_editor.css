@@ -1,0 +1,14 @@
+.md-editor { display: inline-block; width: 100%; max-width: 60rem; }
+.md-toolbar { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 4px; }
+.md-toolbar button {
+  padding: 4px 10px; border: 1px solid #999; border-radius: 4px;
+  background: #f5f5f5; color: #222; cursor: pointer; font-size: 13px;
+}
+.md-toolbar button:hover { background: #e8e8e8; }
+.md-toolbar .md-toggle { margin-left: auto; background: #8b1a1a; color: #fff; border-color: #8b1a1a; }
+.md-preview {
+  min-height: 8em; padding: 10px 14px; border: 1px dashed #999; border-radius: 4px;
+  background: #fffdf8; color: #222; line-height: 1.6;
+}
+.md-preview[hidden], .md-editor textarea[hidden] { display: none; }
+.md-note { margin: 4px 0 0; color: #666; font-size: 12px; }

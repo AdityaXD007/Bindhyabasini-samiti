@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Sample card photo placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6ece0" />
+      <stop offset="100%" stop-color="#eadbc8" />
+    </linearGradient>
+    <pattern id="pat" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M20 4 L36 20 L20 36 L4 20 Z" fill="none" stroke="#7f1d1d" stroke-opacity="0.09" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)" />
+  <rect width="800" height="500" fill="url(#pat)" />
+  <rect x="18" y="18" width="764" height="464" fill="none" stroke="#8b1a1a" stroke-opacity="0.3" stroke-width="1.5" />
+  <g transform="translate(400 250)" text-anchor="middle">
+    <rect x="-150" y="-38" width="300" height="76" rx="6" fill="#fffdf9" fill-opacity="0.92" stroke="#d97706" stroke-width="1.5" />
+    <text y="-2" fill="#7f1d1d" font-family="Georgia, serif" font-size="24" font-weight="700" letter-spacing="3">SAMPLE</text>
+    <text y="24" fill="#524743" font-family="system-ui, sans-serif" font-size="14">Placeholder image</text>
+  </g>
+</svg>

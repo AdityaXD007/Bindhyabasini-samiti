@@ -1,0 +1,153 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+:root {
+  --bg: #faf6f0;
+  --surface: #fffdf9;
+  --surface-muted: #f3ece2;
+  --ink: #1f1917;
+  --ink-muted: #524743;
+  --crimson: #7f1d1d;
+  --crimson-dark: #541010;
+  --crimson-soft: #f9ebeb;
+  --saffron: #a64b00;
+  --saffron-light: #fef3c7;
+  --saffron-border: #d97706;
+  --border: #dfd4c5;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-crimson: var(--crimson);
+  --color-crimson-dark: var(--crimson-dark);
+  --color-crimson-soft: var(--crimson-soft);
+  --color-saffron: var(--saffron);
+  --color-saffron-light: var(--saffron-light);
+  --color-saffron-border: var(--saffron-border);
+  --color-border: var(--border);
+  --font-sans: var(--font-noto-sans-devanagari), "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-serif: var(--font-noto-serif-devanagari), "Noto Serif Devanagari", Georgia, serif;
+}
+
+/* Keep base element styles inside @layer base so Tailwind utilities (e.g. text-white) always win. */
+@layer base {
+  html {
+    font-size: 18px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    line-height: 1.35;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 3px solid var(--saffron-border);
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle traditional Nepali geometric border strip (crimson + saffron) */
+.nepali-border-strip {
+  height: 8px;
+  background-color: #541010;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #d97706 0px,
+    #d97706 10px,
+    #fef3c7 10px,
+    #fef3c7 14px,
+    #7f1d1d 14px,
+    #7f1d1d 24px,
+    #fef3c7 24px,
+    #fef3c7 28px
+  );
+}
+
+/* Rendered Markdown from the Django API (already sanitised by nh3) */
+.rich-text p {
+  margin-bottom: 1rem;
+}
+.rich-text p:last-child {
+  margin-bottom: 0;
+}
+.rich-text h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--crimson);
+}
+.rich-text h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-top: 1.25rem;
+  margin-bottom: 0.4rem;
+}
+.rich-text ul,
+.rich-text ol {
+  margin: 0.75rem 0 1rem 1.5rem;
+}
+.rich-text ul {
+  list-style-type: disc;
+}
+.rich-text ol {
+  list-style-type: decimal;
+}
+.rich-text li {
+  margin-bottom: 0.35rem;
+}
+.rich-text blockquote {
+  border-left: 4px solid var(--saffron-border);
+  padding: 0.5rem 1rem;
+  margin: 1rem 0;
+  background-color: var(--surface-muted);
+  color: var(--ink-muted);
+}
+.rich-text a {
+  color: var(--crimson);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.rich-text a:hover {
+  color: var(--crimson-dark);
+}
+.rich-text table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.95rem;
+}
+.rich-text th,
+.rich-text td {
+  border: 1px solid var(--border);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+.rich-text th {
+  background-color: var(--surface-muted);
+  font-weight: 700;
+}

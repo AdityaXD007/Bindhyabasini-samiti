@@ -1,0 +1,32 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Django REST API and admin for the Bindhyabasini Religious Area Development Committee website"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=6.1.4",
+    "django-cors-headers>=4.9.0",
+    "django-environ>=0.14.0",
+    "djangorestframework>=3.18.3",
+    "drf-spectacular>=0.30.0",
+    "markdown>=3.11.4",
+    "nepali-datetime>=1.0.8.5",
+    "nh3>=0.3.8",
+    "pillow>=13.0.0",
+    "psycopg[binary]>=3.3.10",
+    "whitenoise>=6.9.0",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-django>=4.14.0",
+]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+python_files = ["test_*.py"]
+testpaths = ["tests"]
